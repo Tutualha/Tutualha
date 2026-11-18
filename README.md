@@ -51,24 +51,6 @@ Oi! Me chamo **Arthur**, tenho 21 anos e moro no **DF (Distrito Federal)**. Estu
 
 ---
 
-## 🎮 Games, Redes & Outras Paixões
-
-![Zelda](https://img.shields.io/badge/The_Legend_of_Zelda-2e8b57?style=for-the-badge&logo=triforce&logoColor=white)
-![Donkey Kong](https://img.shields.io/badge/Donkey_Kong-8b4513?style=for-the-badge)
-![Ragnarok](https://img.shields.io/badge/Ragnarok_Online-c0392b?style=for-the-badge)
-![Redes](https://img.shields.io/badge/Redes_de_Computadores-0e76a8?style=for-the-badge&logo=cisco&logoColor=white)
-![Edição](https://img.shields.io/badge/Edição_de_Vídeo-6a0dad?style=for-the-badge&logo=adobepremierepro&logoColor=white)
-
-> 🗡️ *"It's dangerous to go alone! Take this."* — e eu levo meu código junto.
-
-<!--
-  DICA: Coloque aqui GIFs/pixel arts dos seus personagens favoritos
-  (ex.: o personagem de Ragnarok que você já usa), usando:
-  <img src="URL_DO_SEU_GIF" width="80px" alt="Descrição"/>
--->
-
----
-
 ## 📊 Momento Gráficos
 
 <div align="center">
